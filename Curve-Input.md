@@ -11,4 +11,4 @@ There is a huge difference between official curve input.
 - Press "L" to display curve edge length.
 3. Attribute panel
 - After curve drawing terminated, right click curve in viewport
-- Attach your custom attribute by parameter folder (attach parm to <input name> + "_prim_attribs" folder to define curve attribute, and suffix "_point_attribs" to define point attributes)
+- Attach your custom attribute by parameter folder (attach parm to [input name] + "_prim_attribs" folder to define curve attribute, and suffix "_point_attribs" to define point attributes)
