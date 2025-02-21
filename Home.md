@@ -9,3 +9,5 @@ As the usage is similar, [Official Documentation](https://www.sidefx.com/docs/ho
 2. Input
 
 > Curve Input
+![curve_input_panel_widget](https://github.com/user-attachments/assets/95ba604f-caff-4bf3-a425-54bac111979c)
+There is a huge difference between official curve input.
