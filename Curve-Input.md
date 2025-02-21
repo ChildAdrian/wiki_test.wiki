@@ -13,3 +13,4 @@ There is a huge difference between official curve input.
 - After curve drawing terminated, right click curve in viewport
 - In this panel, switch curve type (points, polygon, subdiv, bezier, interpolate) and toggle curve closed/open
 - Attach your custom attribute by parameter folder (attach parm to [input name] + "_prim_attribs" folder to define curve attribute, and suffix "_point_attribs" to define point attributes)
+4. Use sop node "he_convert_curves" in your own HDA to resample input curves
